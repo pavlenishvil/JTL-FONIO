@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FonioJtlBridge")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1a3cf2cfb0d474d68b5209cb2085e1e9b99860e9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a8c9ed2adf1e4c6cb8ff5e8c7fc6f1f361a700ce")]
 [assembly: System.Reflection.AssemblyProductAttribute("FonioJtlBridge")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FonioJtlBridge")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
